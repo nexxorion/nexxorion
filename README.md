@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="NEXORION — Full-Stack Software Engineer">
+<img src="Assets/banner.svg" width="100%" alt="NEXORION — Full-Stack Software Engineer">
 
 <br/>
 
