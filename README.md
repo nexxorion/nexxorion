@@ -17,9 +17,9 @@
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-about.svg" width="100%" alt="01 — About">
+<img src="Assets/h-about.svg" width="100%" alt="01 — About">
 
 <p align="center">
 I'm a <b>Full-Stack Software Engineer from India</b> who designs, builds and ships complete digital products —<br/>
@@ -28,19 +28,19 @@ I focus on <b>clean architecture, system design, performance and AI-powered appl
 and I own the full lifecycle from first idea to production deployment.
 </p>
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal: Nexorion, Full-Stack Software Engineer from India. Building Noxalith, learning Java, exploring RAG, machine learning and scalable backend architecture.">
+<img src="Assets/terminal.svg" width="100%" alt="Terminal: Nexorion, Full-Stack Software Engineer from India. Building Noxalith, learning Java, exploring RAG, machine learning and scalable backend architecture.">
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-domains.svg" width="100%" alt="02 — Engineering Domains">
+<img src="Assets/h-domains.svg" width="100%" alt="02 — Engineering Domains">
 
-<img src="assets/domains.svg" width="100%" alt="Engineering domains: frontend, backend, data engineering and infrastructure">
+<img src="Assets/domains.svg" width="100%" alt="Engineering domains: frontend, backend, data engineering and infrastructure">
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-stack.svg" width="100%" alt="03 — Technology Stack">
+<img src="Assets/h-stack.svg" width="100%" alt="03 — Technology Stack">
 
-<img src="assets/stack.svg" width="100%" alt="Technology stack: React, Tailwind CSS, JavaScript, HTML, CSS, Node.js, MongoDB, Redis, Docker. Learning Java.">
+<img src="Assets/stack.svg" width="100%" alt="Technology stack: React, Tailwind CSS, JavaScript, HTML, CSS, Node.js, MongoDB, Redis, Docker. Learning Java.">
 
 <div align="center">
 <picture>
@@ -50,15 +50,15 @@ and I own the full lifecycle from first idea to production deployment.
 </picture>
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-project.svg" width="100%" alt="04 — Currently Building">
+<img src="Assets/h-project.svg" width="100%" alt="04 — Currently Building">
 
-<img src="assets/project.svg" width="100%" alt="Noxalith — full-stack product, in development">
+<img src="Assets/project.svg" width="100%" alt="Noxalith — full-stack product, in development">
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-activity.svg" width="100%" alt="05 — GitHub Activity">
+<img src="Assets/h-activity.svg" width="100%" alt="05 — GitHub Activity">
 
 <div align="center">
 
@@ -85,17 +85,17 @@ and I own the full lifecycle from first idea to production deployment.
 </div>
 -->
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-principles.svg" width="100%" alt="06 — Engineering Principles">
+<img src="Assets/h-principles.svg" width="100%" alt="06 — Engineering Principles">
 
-<img src="assets/principles.svg" width="100%" alt="Engineering principles: precision, simplicity, scalability, evolution">
+<img src="Assets/principles.svg" width="100%" alt="Engineering principles: precision, simplicity, scalability, evolution">
 
-<img src="assets/divider.svg" width="100%" alt="">
+<img src="Assets/divider.svg" width="100%" alt="">
 
-<img src="assets/h-contact.svg" width="100%" alt="07 — Establish Connection">
+<img src="Assets/h-contact.svg" width="100%" alt="07 — Establish Connection">
 
-<img src="assets/contact.svg" width="100%" alt="Have something ambitious to build? Let's turn bold ideas into reliable, well-crafted software.">
+<img src="Assets/contact.svg" width="100%" alt="Have something ambitious to build? Let's turn bold ideas into reliable, well-crafted software.">
 
 <div align="center">
 
@@ -107,4 +107,4 @@ and I own the full lifecycle from first idea to production deployment.
 
 <br/>
 
-<img src="assets/footer.svg" width="100%" alt="Precision in every line. Excellence in every system. © Nexorion">
+<img src="Assets/footer.svg" width="100%" alt="Precision in every line. Excellence in every system. © Nexorion">
