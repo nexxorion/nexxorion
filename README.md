@@ -1,215 +1,110 @@
 <!-- ====================================================== -->
-<!--            NEXORION  |  CRIMSON NOIR  |  v2            -->
+<!--   NEXORION  |  CRIMSON NOIR  |  v4                    -->
 <!--   Repo must be named exactly: nexxorion/nexxorion       -->
 <!--   Keep the /assets folder next to this README.md        -->
 <!-- ====================================================== -->
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-dark.svg" width="100%" alt="NEXORION — Full-Stack Software Engineer">
-</picture>
-
-<a href="https://github.com/nexxorion">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=FB7185&center=true&vCenter=true&width=720&height=40&lines=Engineering+Beyond+Boundaries.;Building+Scalable+Digital+Systems.;Crafting+Code+With+Precision.;Turning+Complexity+Into+Simplicity.">
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=BE123C&center=true&vCenter=true&width=720&height=40&lines=Engineering+Beyond+Boundaries.;Building+Scalable+Digital+Systems.;Crafting+Code+With+Precision.;Turning+Complexity+Into+Simplicity.">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=E11D48&center=true&vCenter=true&width=720&height=40&lines=Engineering+Beyond+Boundaries.;Building+Scalable+Digital+Systems.;Crafting+Code+With+Precision.;Turning+Complexity+Into+Simplicity." alt="Typing animation">
-  </picture>
-</a>
+<img src="assets/banner.svg" width="100%" alt="NEXORION — Full-Stack Software Engineer">
 
 <br/>
 
-<a href="https://github.com/nexxorion"><img src="https://img.shields.io/badge/GITHUB-9F1239?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://linkedin.com/in/nexxorion"><img src="https://img.shields.io/badge/LINKEDIN-9F1239?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:nexxorion@gmail.com"><img src="https://img.shields.io/badge/CONTACT-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://komarev.com/ghpvc/?username=nexxorion&style=for-the-badge&color=4C0519&label=SOULS+CLAIMED" alt="Profile views">
+<a href="https://github.com/nexxorion"><img src="https://img.shields.io/badge/GITHUB-nexxorion-BE123C?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0409" alt="GitHub"></a>
+<a href="https://linkedin.com/in/nexxorion"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-BE123C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0409" alt="LinkedIn"></a>
+<a href="mailto:nexxorion@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-BE123C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0409" alt="Email"></a>
+<img src="https://komarev.com/ghpvc/?username=nexxorion&style=for-the-badge&color=BE123C&label=PROFILE+VIEWS&labelColor=1A0409" alt="Profile views">
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">⛧ 01 — THE DEVELOPER ⛧</h2>
+<img src="assets/h-about.svg" width="100%" alt="01 — About">
 
 <p align="center">
-I'm a <b>Full-Stack Developer from India</b> who builds modern digital products and hunts down meaningful technical problems.<br/>
-From sharp frontend experiences to backend architecture, databases and infrastructure — I own the whole lifecycle.<br/>
-My obsessions: <b>software architecture · system design · performance · AI-powered applications</b>.
+I'm a <b>Full-Stack Software Engineer from India</b> who designs, builds and ships complete digital products —<br/>
+from refined user interfaces to resilient APIs, data layers and containerized infrastructure.<br/>
+I focus on <b>clean architecture, system design, performance and AI-powered applications</b>,<br/>
+and I own the full lifecycle from first idea to production deployment.
 </p>
 
+<img src="assets/terminal.svg" width="100%" alt="Terminal: Nexorion, Full-Stack Software Engineer from India. Building Noxalith, learning Java, exploring RAG, machine learning and scalable backend architecture.">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/h-domains.svg" width="100%" alt="02 — Engineering Domains">
+
+<img src="assets/domains.svg" width="100%" alt="Engineering domains: frontend, backend, data engineering and infrastructure">
+
+<img src="assets/divider.svg" width="100%" alt="">
+
+<img src="assets/h-stack.svg" width="100%" alt="03 — Technology Stack">
+
+<img src="assets/stack.svg" width="100%" alt="Technology stack: React, Tailwind CSS, JavaScript, HTML, CSS, Node.js, MongoDB, Redis, Docker. Learning Java.">
+
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/identity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/identity-light.svg">
-  <img src="assets/identity-dark.svg" width="85%" alt="Nexorion — Full-Stack Developer from India. Building Noxalith, learning Java, exploring RAG, ML, system design and scalable backend architecture.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nodejs,js,html,css,tailwind,mongodb,redis,docker,java&theme=dark">
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nodejs,js,html,css,tailwind,mongodb,redis,docker,java&theme=light">
+  <img src="https://skillicons.dev/icons?i=react,nodejs,js,html,css,tailwind,mongodb,redis,docker,java" alt="React, Node.js, JavaScript, HTML, CSS, Tailwind CSS, MongoDB, Redis, Docker, Java">
 </picture>
 </div>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center"> 02 — ENGINEERING DOMAINS </h2>
+<img src="assets/h-project.svg" width="100%" alt="04 — Currently Building">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🗡️ Frontend Engineering
-Modern interfaces, responsive experiences, component architecture and frontend performance.
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ Backend Engineering
-API architecture, server-side development, application logic and scalable services.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🕸️ Data Engineering
-Database design, data management, caching and persistence systems.
-
-</td>
-<td width="50%" valign="top">
-
-### 🔥 Infrastructure
-Containerization, cloud technologies, Linux environments and deployment workflows.
-
-</td>
-</tr>
-</table>
+<img src="assets/project.svg" width="100%" alt="Noxalith — full-stack product, in development">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">☠️ 03 — TECHNOLOGY ARSENAL ☠️</h2>
+<img src="assets/h-activity.svg" width="100%" alt="05 — GitHub Activity">
 
-<h3 align="center">⚔️ CORE WEAPONS</h3>
 <div align="center">
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnodejs%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cmongodb%2Credis%2Cdocker&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react%2Cnodejs%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cmongodb%2Credis%2Cdocker&theme=light">
-  <img src="https://skillicons.dev/icons?i=react%2Cnodejs%2Cjs%2Chtml%2Ccss%2Ctailwind%2Cmongodb%2Credis%2Cdocker" alt="Core stack">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=0A0407&ring=E11D48&fire=FB7185&currStreakLabel=FB7185&sideLabels=F6EAED&dates=A58A92&currStreakNum=FFFFFF&sideNums=FFFFFF">
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=FFF5F6&ring=BE123C&fire=E11D48&currStreakLabel=9F1239&sideLabels=27272A&dates=71717A&currStreakNum=18181B&sideNums=18181B">
+  <img width="85%" src="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=FFF5F6&ring=BE123C&fire=E11D48&currStreakLabel=9F1239&sideLabels=27272A&dates=71717A&currStreakNum=18181B&sideNums=18181B" alt="GitHub contribution streak">
 </picture>
+
 </div>
 
-<h3 align="center"> IN TRAINING</h3>
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light">
-  <img src="https://skillicons.dev/icons?i=java" alt="Java">
-</picture>
-</div>
+<!--
+  OPTIONAL — Contribution snake (crimson).
+  1. Keep .github/workflows/snake.yml in this repo.
+  2. Repo → Actions → "Generate Contribution Snake" → Run workflow (wait ~1 min).
+  3. Remove the comment markers around this block.
 
-<h3 align="center">🕷️ EXTENDED ARSENAL</h3>
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cexpress%2Cpostgres%2Cmysql%2Clinux%2Cnginx%2Caws%2Cgit%2Cgithub%2Cpostman&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cexpress%2Cpostgres%2Cmysql%2Clinux%2Cnginx%2Caws%2Cgit%2Cgithub%2Cpostman&theme=light">
-  <img src="https://skillicons.dev/icons?i=ts%2Cnextjs%2Cexpress%2Cpostgres%2Cmysql%2Clinux%2Cnginx%2Caws%2Cgit%2Cgithub%2Cpostman" alt="Extended stack">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nexxorion/nexxorion/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nexxorion/nexxorion/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/nexxorion/nexxorion/output/github-snake.svg" width="100%">
 </picture>
 </div>
+-->
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">🔥 04 — CURRENTLY BUILDING 🔥</h2>
+<img src="assets/h-principles.svg" width="100%" alt="06 — Engineering Principles">
 
-<div align="center">
-
-#  NOXALITH 
-
-**PRODUCT ENGINEERING · FULL-STACK DEVELOPMENT**
-
-<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-9F1239?style=for-the-badge&logo=github&logoColor=white" alt="In development">
-
-Exploring modern full-stack development, product architecture and practical engineering solutions.
-
-*More projects and technical case studies rising soon.*
-
-</div>
+<img src="assets/principles.svg" width="100%" alt="Engineering principles: precision, simplicity, scalability, evolution">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-<h2 align="center">📈 05 — GITHUB STATISTICS 📈</h2>
+<img src="assets/h-contact.svg" width="100%" alt="07 — Establish Connection">
+
+<img src="assets/contact.svg" width="100%" alt="Have something ambitious to build? Let's turn bold ideas into reliable, well-crafted software.">
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=nexxorion&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FB7185&icon_color=E11D48&text_color=F8FAFC&rank_icon=github&cache_seconds=14400">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=nexxorion&show_icons=true&hide_border=true&bg_color=FFF5F5&title_color=9F1239&icon_color=E11D48&text_color=27272A&rank_icon=github&cache_seconds=14400">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=nexxorion&show_icons=true&hide_border=true&bg_color=FFF5F5&title_color=9F1239&icon_color=E11D48&text_color=27272A&rank_icon=github" alt="GitHub stats">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nexxorion&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FB7185&text_color=F8FAFC&cache_seconds=14400">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=nexxorion&layout=compact&hide_border=true&bg_color=FFF5F5&title_color=9F1239&text_color=27272A&cache_seconds=14400">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nexxorion&layout=compact&hide_border=true&bg_color=FFF5F5&title_color=9F1239&text_color=27272A" alt="Top languages">
-</picture>
+<a href="https://github.com/nexxorion"><img src="https://img.shields.io/badge/GITHUB-nexxorion-BE123C?style=for-the-badge&logo=github&logoColor=white&labelColor=1A0409" alt="GitHub"></a>
+<a href="https://linkedin.com/in/nexxorion"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-BE123C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1A0409" alt="LinkedIn"></a>
+<a href="mailto:nexxorion@gmail.com"><img src="https://img.shields.io/badge/EMAIL-GET%20IN%20TOUCH-BE123C?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1A0409" alt="Email"></a>
+
+</div>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=0D0D0D&ring=E11D48&fire=FB7185&currStreakLabel=FB7185&sideLabels=F8FAFC&dates=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=FFF5F5&ring=9F1239&fire=E11D48&currStreakLabel=9F1239&sideLabels=27272A&dates=71717A&currStreakNum=18181B&sideNums=18181B">
-  <img width="70%" src="https://streak-stats.demolab.com?user=nexxorion&hide_border=true&background=FFF5F5&ring=9F1239&fire=E11D48&currStreakLabel=9F1239&sideLabels=27272A&dates=71717A&currStreakNum=18181B&sideNums=18181B" alt="GitHub streak">
-</picture>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-<h2 align="center">🗡️ 06 — ENGINEERING PHILOSOPHY 🗡️</h2>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 01 / PRECISION
-Every implementation needs a clear purpose and a clean execution.
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / SIMPLICITY
-The best solutions cut away everything unnecessary.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 03 / SCALABILITY
-Build for maintainability, performance and future growth.
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / EVOLUTION
-Never stop learning, experimenting and sharpening the craft.
-
-</td>
-</tr>
-</table>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-<h2 align="center"> 07 — ESTABLISH CONNECTION </h2>
-
-<div align="center">
-
-### Have something ambitious to build?
-**Let's turn bold ideas into meaningful software.**
-
-<a href="https://github.com/nexxorion"><img src="https://img.shields.io/badge/GITHUB-9F1239?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-<a href="https://linkedin.com/in/nexxorion"><img src="https://img.shields.io/badge/LINKEDIN-9F1239?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:nexxorion@gmail.com"><img src="https://img.shields.io/badge/EMAIL-9F1239?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-*"Precision in every line. Excellence in every system."*
-
-</div>
-
-<img src="assets/footer.svg" width="100%" alt="">
-
-<div align="center"><sub>© NEXORION · ENGINEERED WITH INTENTION</sub></div>
+<img src="assets/footer.svg" width="100%" alt="Precision in every line. Excellence in every system. © Nexorion">
